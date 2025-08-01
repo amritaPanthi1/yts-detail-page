@@ -1,0 +1,250 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Special+Gothic+Condensed+One&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Arimo&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  width: 100%;
+}
+
+ul li {
+  list-style: none;
+}
+
+a,
+a:hover,
+a:focus,
+a:active {
+  text-decoration: none;
+  box-sizing: border-box;
+}
+/* Whole page */
+body {
+  font-family: Arimo, Arial, Helvetica, "Lucida Grande", sans-serif;
+}
+.navbar-style {
+  letter-spacing: -0.03em;
+  font-size: 16px;
+  background-color: #1d1d1d;
+}
+.custom-box {
+  height: 40px;
+  margin-left: 5%;
+}
+.form input {
+  margin-top: 4px;
+  background-color: #1d1d1d;
+  color: #fff;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+.movie-text-style {
+  color: #919191;
+  padding-top: 5px;
+  padding-left: 10px;
+}
+.text-small-bold-gray {
+  font-size: 0.85em;
+  font-weight: bold;
+  color: #919191;
+  padding: 10px;
+}
+.text-small-bold-white {
+  font-size: 0.85em;
+  font-weight: bold;
+  color: #fff;
+  padding: 3px;
+}
+
+.bg-image-custom {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("https://img.yts.mx/assets/images/movies/deep_cover_2025/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding-top: 30px;
+  overflow-x: hidden;
+}
+.yts-icon {
+  width: 16px;
+  height: 16px;
+}
+.download-yts {
+  font-size: 2.75em;
+  font-weight: 700;
+  text-shadow: 0 2px 2px rgba(0, 0, 0, 0.4);
+  margin-bottom: 15px;
+  margin-top: 0px;
+  color: #fff;
+}
+.icon{
+  color: #6ac045"
+}
+.text-muted-custom {
+  font-size: 0.95em;
+  color: #ccc;
+  width: 650px;
+  margin: 0 auto;
+  line-height: 21px;
+}
+.blue-text-box {
+  color: #428bca;
+  width: 650px;
+  margin: 0 auto 30px auto;
+  line-height: 21px;
+}
+.rss-image {
+  width: 24px;
+  height: 24px;
+}
+.more-featured {
+  color: #428bca;
+  text-decoration: none;
+}
+.img-fluid {
+  width: 210px;
+  height: 315px;
+  border: 5px solid #fff;
+}
+.img-fluid:hover {
+  border: 5px solid #6ac045;
+}
+.box-text {
+  border: 6px solid #4b9924;
+  letter-spacing: -0.03em;
+  font-size: 16px;
+  background-color: #1d1d1d;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 10px;
+}
+.download-image {
+  width: 20px;
+  height: 20px;
+}
+.leaked-private-text {
+  font-size: 11px;
+  letter-spacing: -0.03em;
+}
+.Personal-data-disclosing {
+  color: #abcc06;
+  font-size: 11px;
+  letter-spacing: -0.03em;
+  padding-top: 4px;
+}
+.span1 {
+  background: #731407;
+  color: white;
+}
+.do-not-risk-text {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #4c96d0;
+}
+.button-item {
+  background-color: #75c74e;
+  width: 250px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+.img-responsive {
+  width: 210px;
+  height: 315px;
+  border: 5px solid #fff;
+}
+.img-responsive:hover {
+  border: 5px solid #6ac045;
+}
+.image-yts-item {
+  width: 210px;
+  height: 315px;
+  border: 5px solid #fff;
+}
+.image-yts-item:hover {
+  border: 5px solid #6ac045;
+}
+.the-stff-image{
+  border: 5px solid #fff;
+    max-width: 100%;
+}
+.download{
+  margin-right: 10px;
+    line-height: 1;
+    background: #6ac045;
+}
+.downloard-button{
+  border: 1px solid rgba(255, 255, 255, .16);
+    border-radius: 2px;
+    padding: 4px 6px;
+  margin: 0px 3px;
+  background-color:rgba(255, 255, 255, .16) ;
+}
+.the-stuff{
+  font-family: 'Arimo', Arial, Helvetica, "Lucida Grande", sans-serif;
+  text-shadow: 0 2px 2px rgba(0, 0, 0, .4);
+
+}
+.available-button{
+  background: rgba(27, 27, 35, .4);
+    padding: 5px 12px;
+    border: 1px solid rgba(255, 255, 255, )   ;
+      font-size: 14px;
+
+}
+.downloard-subtitles{
+  background: rgba(27, 27, 35, .4);
+    padding: 5px 12px;
+}
+.rt-certified{
+  width: 30px;
+}
+.similar-movies-image {
+  width: 150px;
+  height: 92px;
+  border: 4px solid #fff;
+  margin-bottom: 10px;
+  display: block;
+}
+.downloading-torrents{
+  margin: 0px;
+    padding: 10px 12px;
+    border: 1px solid #75C74E;
+    border-radius: 4px;
+}
+.torrent-text{
+  color: #ABCC06;
+  font-size: 13px;
+    line-height: 20px;
+}
+.get-hide-vpn{
+  background-color: #75c74e;
+  width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+#moreText{
+display: none;
+}
+.amalgamanted-text{
+  color: #919191;
+line-height: 24px;
+}
+.larry-cohen{
+  width: 70px;
+  border-radius: 50px;
+}
+.border-image{
+  border-bottom: 1px solid #2f2f2f;
+}
+.subtitles{
+  color: #6ac045;
+}
